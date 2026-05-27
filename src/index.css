@@ -476,3 +476,12 @@ tr:hover {
 ::-webkit-scrollbar-thumb:hover {
   background: #0056b3;
 }
+
+.slider_image {
+  max-width: 500px;
+  max-height: 500px;
+  width: "100%";
+  height: "100%";
+  object-fit: "contain";
+  border-radius: 13px;
+}
